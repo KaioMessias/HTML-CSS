@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes em CSS</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            /*
+            Medidas Absolutas
+            cm, mm, in, px, pt, pc
+            
+            Medidas Relativas 
+            em, ex, rem, vw, vh, %
+            */
+            font-size: 1em;
+            font-weight: 200;
+            /*ligther, normal, bold, bolder*/
+            font-style: italic;
+            text-decoration: underline;
+        }
+        h1, h2 {
+            /* font-style -> font-weight -> font-size -> font-family*/
+            font: normal 200 1em georgia 'times new roman' times serif 
+        }
+        h3{
+            /*Forma mais simplificada de fazer*/
+            font: italic 20px georgia, 'times new roman'
+        }
+    </style>
+</head>
+<body>
+    <h1>Trabalhando com Fontes</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo sint dicta cumque minima fugiat perferendis quas commodi repudiandae esse temporibus ea quisquam doloribus itaque, corporis omnis molestiae, fuga recusandae quaerat. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste officiis tenetur iure voluptatibus quia, nostrum, sed obcaecati, praesentium iusto ipsum voluptatum quam laboriosam impedit tempore assumenda! Suscipit obcaecati quia cum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil atque animi sunt suscipit labore quis qui perspiciatis debitis. Ab enim consequatur optio, iste ratione fugiat deserunt autem numquam doloremque! Repudiandae.</p>
+    <h2>Subtítulo do Exercicio</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem sunt delectus corporis inventore necessitatibus vitae blanditiis quia dolorum alias consequatur, voluptates quo et! Recusandae libero iste, nesciunt eius cupiditate facilis!</p>
+    <h3>Exemplo</h3>
+</body>
+</html>
